@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "966636028724",
+    "project_id": "flutter-performance-moni-1a6b5",
+    "storage_bucket": "flutter-performance-moni-1a6b5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:966636028724:android:92f2ca8f1073159b965b61",
+        "android_client_info": {
+          "package_name": "com.example.firebase_performance_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPJWRU8Fqt4SK6IJOfieKjTUOOYbqLQJI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:966636028724:android:fb59006ad2ed06d3965b61",
+        "android_client_info": {
+          "package_name": "com.example.firebase_performance_flutter_example"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPJWRU8Fqt4SK6IJOfieKjTUOOYbqLQJI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
